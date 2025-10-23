@@ -1,19 +1,19 @@
 # Document Processing Pipeline
-
-A multi-stage document processing pipeline that handles invoices, receipts, and contracts. Built as a prototype to demonstrate clean architecture and practical engineering decisions.
+Author: Miguel Moura
+A multi-stage document processing pipeline that handles invoices, receipts, and contracts. Built as a prototype to demonstrate clean architecture and practical engineering decisions. 
 
 ## What It Does
 
 Upload a document → Extract text with OCR → Parse metadata → Validate data → Store everything
 
-The system processes documents asynchronously, tracking status throughout the pipeline and providing a REST API to check progress and retrieve results.
+The system processes documents asynchronously, tracking status throughout the pipeline and providing a REST API to check progress and retrieve results. You can use Postman for testing purposes. 
 
 ## Architecture Decisions
 
 ### Tech Stack
-- **Node.js + TypeScript + Express**: Keeps things simple and maintainable. No need to overcomplicate a prototype.
-- **Redis**: Does double duty - stores documents/metadata AND could easily become a queue system later.
-- **Docker**: Makes setup trivial. Just `docker-compose up` and you're running.
+- **Node.js + TypeScript + Express**: What i'm the most proefficient and believe is the best stack for this simple problem. 
+- **Redis**: Stores the data and metadata. Can be used later
+- **Docker**:  Just `docker-compose up` or instal redis-cli locally and run it
 
 ### Why These Choices?
 
@@ -186,4 +186,4 @@ Tests cover:
 
 ---
 
-Built in ~4 hours to demonstrate architecture and decision-making, not production completeness. The code prioritizes clarity and maintainability over optimization.
+Built in ~6 hours to demonstrate architecture and decision-making, not production completeness. The code prioritizes clarity and maintainability over optimization.
